@@ -1,0 +1,1 @@
+vote by yes or no
